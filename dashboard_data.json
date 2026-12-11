@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-11",
+  "generated": "2026-12-12",
   "generated_time": "2026-05-21 05:55:03",
-  "run_label": "08:30 IST \u2014 Global Markets Open \u2014 11 Dec 2026",
+  "run_label": "Scheduled \u2014 12 Dec 2026 00:39 IST",
   "current": {
     "gcpi_score": 29.38,
     "effective_gcpi": 32.9,
@@ -2068,20 +2068,10 @@
       ]
     }
   },
-  "run_context": "global_open_830am_IST",
-  "ai_context": "global market open context. Asian markets have closed, European markets are opening, US futures are active.",
-  "last_updated": "2026-12-11 10:06 IST",
+  "run_context": "scheduled_run",
+  "ai_context": "scheduled update context.",
+  "last_updated": "2026-12-12 00:39 IST",
   "price_log": [
-    {
-      "date": "2026-12-04",
-      "time": "09:29 IST",
-      "context": "global_open_830am_IST",
-      "nifty": null,
-      "sp500": null,
-      "dxy": null,
-      "brent": null,
-      "vix": null
-    },
     {
       "date": "2026-12-05",
       "time": "01:20 IST",
@@ -2166,6 +2156,16 @@
       "date": "2026-12-11",
       "time": "10:06 IST",
       "context": "global_open_830am_IST",
+      "nifty": null,
+      "sp500": null,
+      "dxy": null,
+      "brent": null,
+      "vix": null
+    },
+    {
+      "date": "2026-12-12",
+      "time": "00:39 IST",
+      "context": "scheduled_run",
       "nifty": null,
       "sp500": null,
       "dxy": null,
